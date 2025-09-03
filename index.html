@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            margin: 0px;
+            font-family: sans-serif;
+            background-color: #ffffff;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0px;
+            padding: 12px 40px;
+            background: white;
+            border-bottom: 1px solid rgb(244, 243, 243);
+            /* Adds bottom border */
+        }
+
+        .navbar:hover {
+            cursor: pointer;
+        }
+
+        .search input {
+            border: none;
+            height: 30px;
+            background-color: whitesmoke;
+            border-radius: 25px;
+            margin-top: 3px;
+            width: 70%;
+        }
+
+        .search {
+            background-color: whitesmoke;
+            border: 1px solid white;
+            border-radius: 15px;
+            width: 35%;
+        }
+        .cart-btn{
+            display:inline-flex;
+            align-items: center;
+            gap:8px;
+            background: #e6e6e6;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+        }
+        .cart-btn img {
+            width:24px;
+            height:24px;
+            color: #fff;
+
+
+        }
+        .cart-btn My cart{
+            text-align: #318616;
+            
+            
+        }
+
+        .navbar {
+            height: 20%;
+            border-color: 1px solid whitesmoke;
+            padding: 20px;
+        }
+
+        .imagecontainer img {
+            background-color: white;
+            width: 80%;
+        }
+
+        .imagecontainer:hover {
+            cursor: pointer;
+        }
+
+        button {
+            height: 40px;
+        }
+
+        .dropdown {
+            font-family: sans-serif;
+            height: 20px;
+        }
+
+        .dropdown h3 {
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+
+        .dropdown p {
+            margin-top: 0px;
+            padding-top: 5px;
+        }
+
+        .login {
+            border: none;
+            background-color: white;
+            font-size: large;
+            font-family: sans-serif;
+            cursor: pointer;
+        }
+
+        .imagecontainer img {
+            margin-left: 9%;
+        }
+
+        .ordernow {
+            display: flex;
+            justify-content: space-between;
+            margin-left: 10%;
+            margin-right: 20%;
+            cursor: pointer;
+        }
+
+        .ordernow img {
+            width: 32%;
+        }
+
+        .items {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 9%;
+            margin-right: 10%;
+        }
+
+        .items:hover {
+            cursor: pointer;
+        }
+
+        .items img {
+            width: 10%;
+        }
+
+        .items2 {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 9%;
+            margin-right: 10%;
+        }
+
+        .items2:hover {
+            cursor: pointer;
+        }
+
+        .items2 img {
+            width: 10%;
+        }
+
+        body h2 {
+            margin-left: 10%;
+        }
+
+        .Dairy-items {
+            
+            font-family: sans-serif;
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 9%;
+            margin-right: 10%;
+
+        }
+
+        .Dairy-items:hover {
+            cursor: pointer;
+        }
+
+        .h5 {
+            font-family: sans-serif;
+            font-weight: normal;
+            color: #ffffff;
+        }
+
+        .p {
+            justify-content: left;
+        }
+
+        .dairy {
+            box-shadow: 0px 1px 4px rgba(164, 163, 163, 0.4);
+            border-radius: 10px;
+            padding: 10px;
+            padding-bottom: 0%;
+            margin-right: 20px;
+            max-height: 30%; 
+
+
+
+
+        }
+        .dairy p{
+            color: #555;
+        }
+
+        .button {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            color:#318616 ;
+
+        }
+
+        .add {
+            border-radius: 12px;
+            border-width: thin;
+            background-color: white;
+            border-color: #318616;
+            border-style: solid;
+            padding-left: 20px;
+            padding-right: 20px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            margin-top: 5px;
+            color: #318616;
+        }
+
+        .add:hover {
+            cursor: pointer;
+        }
+
+        .Dairy-items img {
+            width: 80%;
+            object-fit: cover;
+            aspect-ratio: 4/4;
+        }
+
+        .papers {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 9%;
+            margin-right: 10%;
+        }
+
+        .papers:hover {
+            cursor: pointer;
+        }
+
+        .rolling {
+            box-shadow: 0px 1px 4px rgba(164, 163, 163, 0.4);
+            border-radius: 10px;
+            padding: 10px;
+            padding-bottom: 0%;
+            margin-right: 20px;
+            max-height: 30%;
+        }
+
+        .rolling img {
+            width: 80%;
+        }
+        .rolling p{
+            color: #555;
+        }
+
+
+        .candies-container {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 9%;
+            margin-right: 10%;
+        }
+
+        .candies:hover {
+            cursor: pointer;
+        }
+
+        .candies img {
+            width: 80%;
+        }
+        .candies p{
+            color: #555;
+        }
+
+        .candies {
+            box-shadow: 0px 1px 4px rgba(164, 163, 163, 0.4);
+            border-radius: 10px;
+            padding: 10px;
+            padding-bottom: 0%;
+            margin-right: 20px;
+            max-height: 30%;
+        }
+
+        /* ------------------------ */
+        .end {
+            display: flex;
+            justify-content: space-evenly;
+            font-family: sans-serif;
+            padding: 40px;
+            max-width: 1200px;
+            margin-left: 5%;
+            margin-right: 10%;
+            gap: 80px;
+        }
+
+        .left {
+            width: 45%;
+            margin-right: 2%;
+            
+        }
+        .right{
+            width: 80%;
+            margin-left: 1%;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .links a,
+        .categories a {
+            font-size: 14px;
+            color: rgb(158, 153, 153);
+            text-decoration: none;
+            line-height: 1.4;
+            /* Reduce spacing between lines */
+            display: inline-block;
+            margin-bottom: 4px;
+            /* Slightly smaller gap */
+        }
+
+        .links {
+            display: flex;
+            gap: 90px;
+            /* Space between columns */
+        }
+
+
+        .categories {
+            display: flex;
+            gap: 30px;
+            gap: 90px;
+        }
+
+        .right span {
+            color: green;
+            font-size: 14px;
+        }
+
+        /* ---------------------------------------------- */
+
+
+
+
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: rgb(158, 153, 153);
+            margin-left: 15%;
+            margin-right: 10%;
+            padding: 20px 40px;
+            /* border-top: 1px solid #eee; */
+            background-color: #ffffff;
+            font-size: 14px;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+            font-weight: 400;
+        }
+
+        .download-app {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        .download-app img {
+            height: 35px;
+            cursor: pointer;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons .icon {
+            background: black;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .footer-note {
+            width: 80%;
+            margin-left: 9%;
+            padding: 20px 40px;
+            font-size: 14px;
+            color: rgb(158, 153, 153);
+            background-color: #fff;
+        }
+
+
+
+
+        /* .end {
+            display: flex;
+            margin-left: 10%;
+
+        }
+        .right{
+            margin: left 20%;
+        }
+
+        .end a {
+            text-decoration: none;
+        }
+
+        .h3 {
+            margin-left: 20%;
+        }
+
+        .links {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 10%;
+            margin-right: 10%;
+        }
+
+        .links a {
+            text-decoration: none;
+        }
+
+        .useful-links1 {
+            margin-right: 10%;
+        }
+
+        .useful-links2 {
+            margin-left: 10%;
+        }
+
+        .useful-links3 {
+            margin-left: 10%;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 10%;
+        } */
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <svg width="134" height="30" viewBox="0 0 114 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M14.3342 7.186C16.2619 7.186 17.9832 7.66644 19.4978 8.62732C21.0262 9.57447 22.2242 10.9197 23.0917 12.663C23.9316 14.3377 24.3516 16.3075 24.3516 18.5724C24.3516 20.7687 23.9316 22.7316 23.0917 24.4612C22.2517 26.1908 21.0675 27.5429 19.5391 28.5175C17.9969 29.5058 16.2619 30 14.3342 30C12.9297 30 11.6078 29.7117 10.3685 29.1352C9.12927 28.5587 8.06901 27.7488 7.18775 26.7056V29.4852H0V0H7.18775V10.4598C8.06901 9.41661 9.12927 8.61359 10.3685 8.05079C11.6078 7.47426 12.9297 7.186 14.3342 7.186ZM12.1861 24.0494C13.2051 24.0494 14.1139 23.8161 14.9125 23.3493C15.7112 22.8826 16.3377 22.2306 16.7921 21.3933C17.2465 20.5697 17.4737 19.6294 17.4737 18.5724C17.4737 17.5429 17.2465 16.6095 16.7921 15.7721C16.3377 14.9348 15.7112 14.2828 14.9125 13.8161C14.1139 13.3493 13.2051 13.116 12.1861 13.116C11.2223 13.116 10.3617 13.3493 9.60432 13.8161C8.84699 14.269 8.2549 14.9073 7.82804 15.731C7.40118 16.5683 7.18775 17.5154 7.18775 18.5724C7.18775 19.6294 7.40118 20.5765 7.82804 21.4139C8.2549 22.2375 8.84699 22.8826 9.60432 23.3493C10.3617 23.8161 11.2223 24.0494 12.1861 24.0494Z"
+                fill="#F8CB46"></path>
+            <path d="M25.3356 29.4852V0H32.5233V29.4852H25.3356Z" fill="#F8CB46"></path>
+            <path d="M34.5607 29.4852V7.68016H41.7071V29.4852H34.5607Z" fill="#F8CB46"></path>
+            <path
+                d="M57.2319 7.186C58.7603 7.186 60.1372 7.5429 61.3627 8.25669C62.5882 8.95676 63.5521 9.94509 64.2544 11.2217C64.9291 12.512 65.2664 13.9739 65.2664 15.6074V29.4852H58.4092V17.2135C58.4092 16.4173 58.2508 15.7104 57.9341 15.0927C57.6312 14.4612 57.1974 13.9739 56.6329 13.6307C56.0821 13.2876 55.4349 13.116 54.6914 13.116C53.9891 13.116 53.3419 13.2876 52.7498 13.6307C52.1577 13.9602 51.6965 14.4132 51.366 14.9897C51.0218 15.5388 50.8496 16.1839 50.8496 16.9252L50.8083 29.4852H43.6619V7.68016H50.8083V10.1716C51.483 9.23816 52.3849 8.51064 53.5141 7.98902C54.6432 7.45367 55.8824 7.186 57.2319 7.186Z"
+                fill="#F8CB46"></path>
+            <path
+                d="M81.0597 17.2135L89.1769 29.4852H81.0597L76.3091 21.7639L74.1198 24.2965V29.4852H66.932V0H74.1198V16.2869L81.0184 7.68016H89.1356L81.0597 17.2135Z"
+                fill="#F8CB46"></path>
+            <path d="M34.5569 0.00232667H41.7267V5.59207H34.5569V0.00232667Z" fill="#F8CB46"></path>
+            <path d="M90.3176 29.4198V7.61479H97.464V29.4198H90.3176Z" fill="#54B226"></path>
+            <path
+                d="M112.575 23.2634L114 27.855C113.353 28.4727 112.534 28.9737 111.542 29.3581C110.564 29.7424 109.607 29.9346 108.671 29.9346C107.322 29.9346 106.117 29.6395 105.057 29.0492C103.996 28.4452 103.17 27.6079 102.578 26.5372C101.986 25.494 101.69 24.2929 101.69 22.9339V13.3183H98.819V7.61479H101.69V0.00241089H108.547V7.61479H113.071V13.3183H108.547V21.6161C108.547 22.3162 108.733 22.8859 109.105 23.3251C109.477 23.7644 109.952 23.984 110.53 23.984C110.943 23.984 111.329 23.9223 111.687 23.7987C112.045 23.6752 112.341 23.4967 112.575 23.2634Z"
+                fill="#54B226"></path>
+            <path d="M90.2609 0.00241089H97.4307V5.59215H90.2609V0.00241089Z" fill="#54B226"></path>
+        </svg>
+        <div class="dropdown">
+            <h3>Delivery in 10 Minutes</h3>
+            <p>46, PN Bus Stand Rd, Arrival Bloc...</p>
+        </div>
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="search...">
+        </div>
+        <button class="login">Login</button>
+        <div class="cart-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/711/711897.png" alt="Cart" width="24" height="24">  
+            My Cart
+        </div>
+    </nav>
+    <br>
+    <div class="imagecontainer">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=2160/layout-engine/2022-05/Group-33704.jpg"
+            width="80%" alt="" />
+    </div>
+    <br>
+    <div class="ordernow">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/pharmacy-WEB.jpg"
+            alt="" />
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-07/Pet-Care_WEB.jpg"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=720/layout-engine/2023-03/babycare-WEB.jpg"
+            alt="">
+    </div>
+    <br>
+    <br>
+    <div class="items">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-12/paan-corner_web.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-2_10.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-3_9.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-4_9.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-5_4.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-6_5.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-7_3.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-8_4.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-9_3.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-10.png"
+            alt="">
+    </div>
+    <div class="items2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-11.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-12.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-13.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-14.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-15.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-16.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-17.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-18.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-19.png"
+            alt="">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/layout-engine/2022-11/Slice-20.png"
+            alt="">
+    </div>
+    <br>
+    <h2>Dairy, Bread & Eggs</h2>
+    <div class="Dairy-items">
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/284977dc-35b2-4a79-b485-8296495f3175.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p><br>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/97376f18-36ad-43d4-b2a9-e5769415f8c2.png"
+                alt="green milk packet">
+            <h5>Vijaya Dairy Pasteurized green packet</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹32</p><br>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/74f12571-1da0-49bf-a5e8-439e26d1f018.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Standardised...</h5>
+            <p>425g</p>
+            <div class="button">
+                <p>₹38</p><br>
+                <p class="add">ADD</p>
+                <!-- <button class="add">ADD</button> -->
+            </div>
+        </div>
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2413a7fe-35bc-44ff-a52f-2c7c9a1bcf59.png"
+                alt="Modern Milk Bread">
+            <h5>Modern Milk soft Bread packet </h5>
+            <p>450g</p>
+            <div class="button">
+                <p>₹55</p><br>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/90788a15-fe30-4f93-923d-bb016d73c7c9.png"
+                alt="Freshen Eggs Farm Fresh White Eggs 6">
+            <h5>Freshen Eggs Farm Fresh White Eggs 6...</h5>
+            <p>6 pieces</p>
+            <div class="button">
+                <p>₹50</p><br>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="dairy">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4a2381a1-1d5a-42a8-a4e0-9cda93ebc791.png"
+                alt="Vijaya Dairy Toned Fresh Milk">
+            <h5>Vijaya Dairy Toned Fresh Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹30</p><br>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+
+    </div>
+    <br>
+    <h2>Rolling paper & tobacco</h2>
+    <div class="papers">
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/0f8ebd88-7b67-4542-bda1-87f8182d767d.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2a6eb6af-8143-4195-a788-c350255a8e1e.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/aea43219-ee8f-4ffc-993d-7cbc19bc348d.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/71ddb6c0-c8d8-47fb-80d6-e89bce9fd498.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/500d636d-e59e-4835-a0e5-3d8e7ad26d3b.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="rolling">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5364507c-8f4b-4bcf-8663-eaedbc3f9fb6.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+
+    </div>
+    <br>
+    <h2>Candies & Gums</h2>
+    <div class="candies-container">
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/12822984-7022-44ea-9975-61892ee10652.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/4f10d180-8987-4870-9c5a-04635e58005b.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/2f7b514d-9925-49ae-b95b-de19aaa32ff3.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5b3e5061-8ba2-44f7-a1f1-703c07d93462.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/498246b3-ac58-4001-8b0f-4498d01bfd2d.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+        <div class="candies">
+            <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/84af17fc-39fd-44f8-ab89-69cc2bd6c2a6.png"
+                alt="gold milk packet">
+            <h5>Vijaya Dairy Gold Full Cream Milk</h5>
+            <p>500ml</p>
+            <div class="button">
+                <p>₹38</p>
+                <button class="add">ADD</button>
+            </div>
+        </div>
+
+
+    </div>
+    <br>
+    <br>
+    
+
+    <div class="end">
+        <div class="left">
+            <h3>Useful Links</h3><br>
+            <div class="links">
+
+                <div class="useful-links1">
+                    <a href="">Blog</a><br>
+                    <a href="">Privacy</a><br>
+                    <a href="">Terms</a><br>
+                    <a href="">FAQs</a><br>
+                    <a href="">Security</a><br>
+                    <a href="">Contact</a><br>
+                </div>
+                <div class="useful-links2">
+                    <a href="">Partner</a><br>
+                    <a href="">Franchise</a><br>
+                    <a href="">Seller</a><br>
+                    <a href="">Warehouse</a><br>
+                    <a href="">Delivery</a><br>
+                    <a href="">Resources</a><br>
+                </div>
+                <div class="useful-links3">
+                    <a href="">Recipes</a>
+                    <a href="">Bistro</a>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <h3>Categories     <span>see all</span></h3><br>
+            <div class="categories">
+
+                <div class="categories1">
+                    <a href="">Vegetables & Fruits</a><br>
+                    <a href="">Cold Drinks & Juices</a><br>
+                    <a href="">Bakery & Biscuits</a><br>
+                    <a href="">Dry Fruits, Masala & Oil</a><br>
+                    <a href="">Paan Corner</a><br>
+                    <a href="">Pharma & Wellness</a><br>
+                    <a href="">Personal Care</a><br>
+                    <a href="">Beauty & Cosmetics</a><br>
+                    <a href="">Electronics & Electricals</a><br>
+                    <a href="">Toys & Games</a><br>
+                    <a href="">Rakhi Gifts</a><br>
+
+                </div>
+                <div class="categories2">
+                    <a href="">Dairy & Breakfast</a><br>
+                    <a href="">Instant & Frozen Food</a><br>
+                    <a href="">Sweet Tooth</a><br>
+                    <a href="">Sauces & Spreads</a><br>
+                    <a href="">Organic & Premium</a><br>
+                    <a href="">Cleaning Essentials</a><br>
+                    <a href="">Ice Creams & Frozen Desserts</a><br>
+                    <a href="">Fashion & Accessories</a><br>
+                    <a href="">Stationery Needs</a><br>
+                    <a href="">Print Store</a><br>
+                </div>
+                <div class="categories3">
+                    <a href="">Munchies</a><br>
+                    <a href="">Tea, Coffee & Health Drinks</a><br>
+                    <a href="">Atta,Rice & Dal</a><br>
+                    <a href="">Chicken, Meat & Fish</a><br>
+                    <a href="">Baby Care</a><br>
+                    <a href="">Home & Office</a><br>
+                    <a href="">Pet Care</a><br>
+                    <a href="">Kitchen & Dining</a><br>
+                    <a href="">Books</a><br>
+                    <a href="">E-Gift Cards</a><br>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <footer>
+        <div class="footer-bottom">
+            <p class="copyright">© Blink Commerce Private Limited, 2016-2025</p>
+            <div class="download-app">
+                <span>Download App</span>
+                <img src="https://blinkit.com/d61019073b700ca49d22.png" alt="App Store">
+                <img src="https://blinkit.com/8ed033800ea38f24c4f0.png" alt="Google Play">
+            </div>
+            <div class="social-icons">
+                <a href="#">
+                    <div class="icon">f</div>
+                </a>
+                <a href="#">
+                    <div class="icon">X</div>
+                </a>
+                <a href="#">
+                    <div class="icon">IG</div>
+                </a>
+                <a href="#">
+                    <div class="icon">in</div>
+                </a>
+                <a href="#">
+                    <div class="icon">@</div>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <p>“Blinkit” is owned & managed by "Blink Commerce Private Limited" and is not related,
+                linked or interconnected in whatsoever manner or nature, to “GROFFR.COM” which is a real estate
+                services business operated by “Redstone Consultancy Services Private Limited”.</p>
+        </div>
+    </footer
+
+</body>
+
+</html>
